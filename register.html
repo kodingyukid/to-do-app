@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Register | To-Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="register">
+  <header class="nav">
+    <div class="brand">📝 To-Do App</div>
+    <nav class="nav-links">
+      <a href="index.html">Login</a>
+      <a href="register.html" class="active">Register</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card narrow">
+      <h1 class="title">Daftar Akun Baru</h1>
+
+      <div id="notification" class="notification" aria-live="polite"></div>
+
+      <form id="registerForm" class="form">
+        <label for="regUsername">Username</label>
+        <input type="text" id="regUsername" placeholder="huruf/angka, min 4 karakter" required />
+
+        <label for="regPassword">Password</label>
+        <input type="password" id="regPassword" placeholder="min 8 karakter" required />
+
+        <label for="regConfirm">Konfirmasi Password</label>
+        <input type="password" id="regConfirm" placeholder="ketik ulang password" required />
+
+        <ul class="hint">
+          <li>Username min. 4 karakter, tanpa spasi</li>
+          <li>Password min. 8 karakter (disarankan ada huruf besar & angka)</li>
+        </ul>
+
+        <button type="submit" class="btn primary">Register</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

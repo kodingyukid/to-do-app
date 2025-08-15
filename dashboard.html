@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard | To-Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="dashboard">
+  <header class="nav">
+    <div class="brand">📝 To-Do App</div>
+    <nav class="nav-links">
+      <span id="welcomeUser" class="muted">@user</span>
+      <a href="#" id="logoutBtn" class="btn small danger">Logout</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1 class="title">Dashboard</h1>
+      <div id="notification" class="notification" aria-live="polite"></div>
+
+      <div class="note-input">
+        <input type="text" id="noteInput" placeholder="Tulis catatan baru..." />
+        <button id="addNoteBtn" class="btn primary">Tambah</button>
+      </div>
+
+      <div class="toolbar">
+        <button id="clearAllBtn" class="btn ghost">Hapus Semua</button>
+      </div>
+
+      <div id="noteList" class="note-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

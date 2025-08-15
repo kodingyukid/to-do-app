@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login | To-Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="login">
+  <header class="nav">
+    <div class="brand">📝 To-Do App</div>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card narrow">
+      <h1 class="title">Masuk ke Akun</h1>
+
+      <div id="notification" class="notification" aria-live="polite"></div>
+
+      <form id="loginForm" class="form">
+        <label for="loginUsername">Username</label>
+        <input type="text" id="loginUsername" placeholder="codymody" required />
+
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" placeholder="••••••••" required />
+
+        <div class="form-row between">
+          <label class="checkbox">
+            <input type="checkbox" id="rememberMe" />
+            <span>Ingat saya</span>
+          </label>
+          <a class="link" href="register.html">Belum punya akun?</a>
+        </div>
+
+        <button type="submit" class="btn primary">Login</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
